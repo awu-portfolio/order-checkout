@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/Wu_Athena_HW2.props" />
+</Project>

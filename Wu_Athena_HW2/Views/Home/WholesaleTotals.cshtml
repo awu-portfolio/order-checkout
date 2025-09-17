@@ -1,0 +1,51 @@
+﻿@model WholesaleOrder
+<h2>Wholesale Order Total</h2>
+<table class="table table-borderless w-auto">
+    <tbody>
+        <tr>
+            <th>Customer Code:</th>
+            <td>@Model.CustomerCode</td>
+        </tr>
+        <tr>
+            <th>Customer Type:</th>
+            <td>@Model.CustomerType</td>
+        </tr>
+        <tr>
+            <th>Preferred Customer:</th>
+            <td>@Model.PreferredCustomer</td>
+        </tr>
+        <tr>
+            <th>Number of Hardbacks:</th>
+            <td>@Model.NumberOfHardbacks</td>
+        </tr>
+        <tr>
+            <th>Number of Paperbacks:</th>
+            <td>@Model.NumberOfPaperbacks</td>
+        </tr>
+        <tr>
+            <th>Total Number of Books:</th>
+            <td>@Model.TotalItems</td>
+        </tr>
+        <tr>
+            <th>Hardback Subtotal:</th>
+            <td>@Model.HardbackSubtotal.ToString("C")</td>
+        </tr>
+        <tr>
+            <th>Paperback Subtotal:</th>
+            <td>@Model.PaperbackSubtotal.ToString("C")</td>
+        </tr>
+        <tr>
+            <th>Subtotal:</th>
+            <td>@Model.Subtotal.ToString("C")</td>
+        </tr>
+        <tr>
+            <th>Delivery Fee:</th>
+            <td>@Model.DeliveryFee.ToString("C")</td>
+        </tr>
+        <tr>
+            <th>Total:</th>
+            <td>@Model.Total.ToString("C")</td>
+        </tr>
+    </tbody>
+</table>
+<a asp-action="Index">Back to homepage</a>
